@@ -191,7 +191,7 @@ for help adding them.
 
 ## Good to know
 
-- **Dark theme** for every visitor, with a gold accent. All colors are set at the top of `styles.css`.
+- **Dark theme** for every visitor, with a teal accent. All colors are set at the top of `styles.css`.
 - **Animations** are turned off automatically for visitors who have
   "reduce motion" switched on in their device settings.
 - **Keyboard friendly:** press `Tab` on the page to move through links;
