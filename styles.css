@@ -4,41 +4,28 @@
    and the whole site updates. Dark mode values are further down.
    ================================================================= */
 
+/* The site uses one dark theme for every visitor.
+   Change --accent to switch the highlight color everywhere. */
 :root {
-  --bg: #f7f7f5;
-  --surface: #ffffff;
-  --text: #16181d;
-  --muted: #555b66;
-  --border: #e2e3e0;
-  --accent: #1f4e79;        /* deep navy blue */
-  --accent-hover: #163a5c;
-  --accent-contrast: #ffffff;
-  --placeholder-bg: #fff6d6;
-  --placeholder-text: #6b5200;
+  color-scheme: dark;
+  --bg: #0d1117;            /* near-black navy */
+  --surface: #151b23;
+  --surface-2: #1b2430;
+  --text: #e9edf2;
+  --muted: #9ba6b4;
+  --border: #262f3b;
+  --accent: #d9ad5b;        /* muted gold */
+  --accent-hover: #ecc77f;
+  --accent-contrast: #15110a;
+  --placeholder-bg: #3a3214;
+  --placeholder-text: #f2dc8c;
 
   --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
   --radius: 12px;
-  --shadow: 0 1px 2px rgba(16, 24, 40, .05), 0 4px 16px rgba(16, 24, 40, .06);
-  --shadow-hover: 0 2px 4px rgba(16, 24, 40, .06), 0 12px 32px rgba(16, 24, 40, .10);
+  --shadow: 0 1px 2px rgba(0, 0, 0, .35), 0 6px 20px rgba(0, 0, 0, .28);
+  --shadow-hover: 0 2px 4px rgba(0, 0, 0, .4), 0 14px 36px rgba(0, 0, 0, .45);
   --max-width: 1080px;
   --header-height: 64px;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #121417;
-    --surface: #1b1e23;
-    --text: #eceef1;
-    --muted: #a3a9b4;
-    --border: #2c3038;
-    --accent: #7fb2e5;
-    --accent-hover: #a5cbf0;
-    --accent-contrast: #0e1a26;
-    --placeholder-bg: #3a3214;
-    --placeholder-text: #f2dc8c;
-    --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 4px 16px rgba(0, 0, 0, .25);
-    --shadow-hover: 0 2px 4px rgba(0, 0, 0, .35), 0 12px 32px rgba(0, 0, 0, .4);
-  }
 }
 
 /* ---------- Base ---------- */
@@ -424,7 +411,7 @@ html:not(.js) .nav-menu { display: flex; position: static; padding: 0; border: 0
   inset: -10px -10px 10px 10px;
   border-radius: 50%;
   background: var(--accent);
-  opacity: .14;
+  opacity: .22;
 }
 .hero-photo-wrap .hero-photo { position: relative; order: 0; }
 @media (min-width: 720px) {
@@ -434,9 +421,11 @@ html:not(.js) .nav-menu { display: flex; position: static; padding: 0; border: 0
 
 /* Stats band */
 .stats-band {
-  background: var(--accent);
-  color: var(--accent-contrast);
+  background: var(--surface);
+  color: var(--text);
+  border-block: 1px solid var(--border);
 }
+.stats-band .stat-num { color: var(--accent); }
 .stats {
   list-style: none;
   margin: 0 auto;
@@ -447,10 +436,10 @@ html:not(.js) .nav-menu { display: flex; position: static; padding: 0; border: 0
 }
 .stats li { display: flex; flex-direction: column; gap: 6px; }
 .stat-num { font-size: clamp(1.75rem, 5vw, 2.5rem); font-weight: 700; letter-spacing: -0.02em; line-height: 1.1; }
-.stat-label { font-size: .9375rem; line-height: 1.45; opacity: .88; }
+.stat-label { font-size: .9375rem; line-height: 1.45; color: var(--muted); }
 @media (min-width: 900px) {
   .stats { grid-template-columns: repeat(4, 1fr); padding-block: 48px; }
-  .stats li + li { border-left: 1px solid color-mix(in srgb, var(--accent-contrast) 25%, transparent); padding-left: 24px; }
+  .stats li + li { border-left: 1px solid var(--border); padding-left: 24px; }
 }
 
 /* Section headings */
@@ -534,8 +523,3 @@ html:not(.js) .nav-menu { display: flex; position: static; padding: 0; border: 0
 .contact-list a { background: var(--bg); }
 /* Work cards aren't links, so no lift on hover */
 .card:hover { transform: none; box-shadow: var(--shadow); }
-@media (prefers-color-scheme: dark) {
-  .stats-band { background: #17283a; color: var(--text); }
-  .stats-band .stat-num { color: var(--accent); }
-  .stats li + li { border-left-color: var(--border); }
-}

@@ -179,8 +179,7 @@ Tips:
 ### Colors and fonts
 
 Open **`styles.css`**. The colors are at the very top in the `:root`
-block (the dark-mode colors are just below). Change `--accent` to
-change the main highlight color everywhere.
+block. Change `--accent` to change the main highlight color everywhere.
 
 The site uses each visitor's built-in system font (San Francisco on
 Apple devices, Segoe UI on Windows, Roboto on Android), so there are no
@@ -192,7 +191,7 @@ for help adding them.
 
 ## Good to know
 
-- **Light / dark mode** follows the visitor's device setting automatically.
+- **Dark theme** for every visitor, with a gold accent. All colors are set at the top of `styles.css`.
 - **Animations** are turned off automatically for visitors who have
   "reduce motion" switched on in their device settings.
 - **Keyboard friendly:** press `Tab` on the page to move through links;
