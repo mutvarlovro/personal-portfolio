@@ -12,7 +12,7 @@ portfolio-site/
 ├── styles.css     ← colors, fonts, layout
 ├── script.js      ← mobile menu, scroll animations (optional extras)
 ├── images/        ← your photos and project images
-│   ├── profile.svg      (placeholder: your photo)
+│   ├── profile.jpg      (your photo)
 │   ├── project-1.svg    (placeholder: project images)
 │   ├── project-2.svg
 │   ├── project-3.svg
@@ -168,7 +168,7 @@ block. The same works for experience entries.
 
 | Placeholder file          | Replace with                          | Ideal size        |
 |---------------------------|---------------------------------------|-------------------|
-| `images/profile.svg`      | your photo, e.g. `profile.jpg`        | square, 600×600 px or larger |
+| `images/profile.jpg`      | a different photo of you (optional)   | square, 600×600 px or larger |
 | `images/project-1.svg` …  | screenshots or images of each project | 1200×675 px (16:9) |
 | `images/og-image.png`     | a sharing preview image (keep the same name to skip editing) | exactly 1200×630 px, PNG or JPG |
 | `images/favicon.svg`      | your own tab icon (optional)          | square            |
