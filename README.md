@@ -13,9 +13,6 @@ portfolio-site/
 ├── script.js      ← mobile menu, scroll animations (optional extras)
 ├── images/        ← your photos and project images
 │   ├── profile.jpg      (your photo)
-│   ├── project-1.svg    (placeholder: project images)
-│   ├── project-2.svg
-│   ├── project-3.svg
 │   ├── og-image.png     (the preview image shown when your link is shared)
 │   └── favicon.svg      (the little icon in the browser tab)
 └── README.md      ← this guide
@@ -129,17 +126,17 @@ Everything is in **`index.html`**. Search the file (`Ctrl + F` /
 | What                      | Where in `index.html`                         |
 |---------------------------|-----------------------------------------------|
 | Browser tab title, Google & sharing description | the `<head>` at the very top |
-| Name, tagline, intro      | the `HERO` section                            |
-| Bio and skills            | the `ABOUT` section                           |
-| Projects                  | the `PROJECTS` section (one `<li>` per card)  |
-| Jobs and education        | the `EXPERIENCE & EDUCATION` section          |
+| Name, headline, intro     | the `HERO` section                            |
+| The four big numbers      | the `KEY NUMBERS` section                     |
+| Bio, strengths, tools, languages | the `ABOUT` section                    |
+| Work highlight cards      | the `SELECTED WORK` section (one `<li>` per card) |
+| Jobs                      | the `EXPERIENCE` section                      |
+| Degrees, awards, extras   | the `EDUCATION` section                       |
 | Email, LinkedIn, GitHub   | the `CONTACT` section                         |
 
-**Placeholders are highlighted in yellow** on the page so you can spot
-them. They look like `[Project name 1]` and have `class="placeholder"`
-in the code. When you replace the text, also delete
-`class="placeholder"` (or just the word `placeholder` from the class
-list) so the yellow highlight disappears.
+If you ever add text you haven't finalised yet, put
+`class="placeholder"` on it and it shows **highlighted in yellow** so
+you can spot it. Remove the class when the text is final.
 
 Examples:
 
@@ -151,11 +148,11 @@ Examples:
 ```
 
 ```html
-<!-- a project link: put the real URL in href -->
-<a href="https://example.com/my-project" class="card-link">My Project</a>
+<!-- a link anywhere in the text -->
+<a href="https://example.com/my-project">My Project</a>
 ```
 
-To **add a project**, copy one whole block from `<li class="reveal">`
+To **add a work card**, copy one whole block from `<li class="reveal">`
 to its closing `</li>` and paste it below. To **remove** one, delete its
 block. The same works for experience entries.
 
@@ -169,7 +166,6 @@ block. The same works for experience entries.
 | Placeholder file          | Replace with                          | Ideal size        |
 |---------------------------|---------------------------------------|-------------------|
 | `images/profile.jpg`      | a different photo of you (optional)   | square, 600×600 px or larger |
-| `images/project-1.svg` …  | screenshots or images of each project | 1200×675 px (16:9) |
 | `images/og-image.png`     | a sharing preview image (keep the same name to skip editing) | exactly 1200×630 px, PNG or JPG |
 | `images/favicon.svg`      | your own tab icon (optional)          | square            |
 
